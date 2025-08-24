@@ -1,0 +1,1 @@
+//1330 rupees keliye kitne 100 50 20 10 rupees ka notes ka notes chahiye using switch case
